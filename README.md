@@ -20,3 +20,8 @@ Each line uses `timestamp | level | message`. The timestamp is read as text, not
 Omit `--level` to count all levels together. Levels match without regard to case; messages match exactly after trimming. The default `--top` is 10. Ties are sorted by message.
 
 LogLens reads the file one line at a time, keeps one dictionary entry per distinct message, then sorts the counts. It never writes to the log.
+
+## Tests
+
+With Python 3 and the .NET 10 SDK installed, run `python3 tests/test_loglens.py`.
+The tests exercise the command-line interface using sample and temporary log files.
